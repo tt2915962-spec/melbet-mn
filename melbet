@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Melbet Mongolia 24/7</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0b0b0b;
+  color: #fff;
+}
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px;
+}
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+}
+.hero h1 {
+  font-size: 48px;
+  color: #d4af37;
+}
+.hero p {
+  font-size: 18px;
+  margin: 20px 0;
+}
+.btn {
+  display: inline-block;
+  background: #d4af37;
+  color: #000;
+  padding: 15px 35px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+}
+.section {
+  margin-top: 60px;
+}
+.section h2 {
+  color: #d4af37;
+  text-align: center;
+  margin-bottom: 30px;
+}
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+.card {
+  background: #151515;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+}
+.footer {
+  text-align: center;
+  padding: 30px;
+  font-size: 14px;
+  color: #aaa;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <div class="hero">
+    <h1>Melbet Mongolia 24/7</h1>
+    <p>Онлайнаар ажиллаж тогтмол орлого олох боломж</p>
+    <a class="btn" href="https://t.me/YOUR_TELEGRAM_USERNAME" target="_blank">
+      Ажилд бүртгүүлэх
+    </a>
+  </div>
+
+  <div class="section">
+    <h2>Ажлын мэдээлэл</h2>
+    <div class="features">
+      <div class="card">📱 Онлайн ажил</div>
+      <div class="card">⏱ Өдөрт 1–2 цаг</div>
+      <div class="card">🎓 Туршлага шаардахгүй</div>
+      <div class="card">🔞 18+</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Давуу тал</h2>
+    <div class="features">
+      <div class="card">🏠 Гэрээсээ ажиллана</div>
+      <div class="card">💰 Тогтмол орлого</div>
+      <div class="card">📚 Үнэгүй сургалт</div>
+      <div class="card">🕒 24/7 дэмжлэг</div>
+    </div>
+  </div>
+
+</div>
+
+<div class="footer">
+  © 2025 Melbet Mongolia 24/7. Бүх эрх хуулиар хамгаалагдсан.
+</div>
+
+</body>
+</html>
